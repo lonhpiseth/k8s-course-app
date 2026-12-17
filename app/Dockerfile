@@ -1,2 +1,2 @@
-FROM nginx:1.16-alpine
+FROM nginxinc/nginx-unprivileged:alpine
    COPY index.html /usr/share/nginx/html/index.html
